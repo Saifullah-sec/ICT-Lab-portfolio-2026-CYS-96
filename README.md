@@ -7,6 +7,8 @@
 | **Course** | Applications of ICT (CMPE-113L) |
 | **Teacher** | Ms. Aqsa Ilyas |
 | **University** | University of Engineering & Technology, Lahore |
+| **Lab No.** | 7 |
+
 
 ## Lab Work
 
